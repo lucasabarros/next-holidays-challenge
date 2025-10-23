@@ -1,0 +1,12 @@
+# Next/Node
+.next
+node_modules
+dist
+coverage
+
+# Env/IDE
+.env
+.env.*
+!.env.example
+.vscode
+.DS_Store
